@@ -1,0 +1,2 @@
+# crypto-bot
+ENVIAR SENALES DE COMPRA DE CRYPTO
